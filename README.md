@@ -63,7 +63,7 @@ The script only uses Python standard library modules:
 
 Clone the repository:
 
-git clone https://github.com/YOUR_USERNAME/ios-cgbi-png-converter.git
+git clone https://github.com/sun-jinian/ios-cgbi-png-converter.git
 
 
 ## USAGE
