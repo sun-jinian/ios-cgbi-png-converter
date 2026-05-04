@@ -64,7 +64,6 @@ The script only uses Python standard library modules:
 Clone the repository:
 
 git clone https://github.com/YOUR_USERNAME/ios-cgbi-png-converter.git
-cd ios-cgbi-png-converter
 
 
 ## USAGE
